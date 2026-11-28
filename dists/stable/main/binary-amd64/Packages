@@ -185,10 +185,10 @@ Installed-Size: 150000
 Depends: libgtk-3-0, libsecret-1-0, libmpv2 | libmpv1, libkeybinder-3.0-0
 Recommends: gnome-keyring, libayatana-appindicator3-1
 Filename: pool/main/Faro-v0.1.8-x64.deb
-Size: 44657530
-MD5sum: 551e3660232096a3845781a6585d643b
-SHA1: 83562966cd0b7002e571f65615fe6ba3a241a532
-SHA256: 40b32c747df7589994abe7e1c1b708cd9d4734e19a847253cc44c8d5753b50ed
+Size: 44657420
+MD5sum: c311bccc43b777be22fbde6fa57612ab
+SHA1: e98654776d017687826de36b43894f201939a08a
+SHA256: ac734fdc4b969938b074e811b51342b372f6bc46ff4087e04f2756378f78ce4f
 Section: utils
 Priority: optional
 Homepage: https://faro.ir
